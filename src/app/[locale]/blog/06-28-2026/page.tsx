@@ -4,10 +4,10 @@ import { useTranslations } from 'next-intl';
 import TypingTitle from '@/components/typing-title';
 import { Link } from '@/src/i18n/navigation';
 import Image from 'next/image';
-import us from '@/public/us.png'
-import italy from '@/public/italy.png'
-import canada from '@/public/canada.png'
-import plane from '@/public/immigration.png'
+import us from '@/public/us.webp'
+import italy from '@/public/italy.webp'
+import canada from '@/public/canada.webp'
+import plane from '@/public/immigration.webp'
 
 
 type Props = {

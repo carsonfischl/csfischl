@@ -3,17 +3,17 @@ import { setRequestLocale } from 'next-intl/server';
 import { useTranslations } from 'next-intl';
 import TypingTitle from '@/components/typing-title';
 import Image from 'next/image';
-import dna2 from '@/public/dna2.jpg';
-import dna3 from '@/public/dna3.jpg';
+import dna2 from '@/public/dna2.webp';
+import dna3 from '@/public/dna3.webp';
 import dna4 from '@/public/dna4.webp';
-import dna5 from '@/public/dna5.png';
-import dna6 from '@/public/dna6.png';
-import dna7 from '@/public/dna7.png';
-import dna8 from '@/public/dna8.png';
-import dna9 from '@/public/dna9.png';
-import dna10 from '@/public/dna10.png';
-import dna16 from '@/public/dna16.jpeg'
-import dna17 from '@/public/dna17.jpg'
+import dna5 from '@/public/dna5.webp';
+import dna6 from '@/public/dna6.webp';
+import dna7 from '@/public/dna7.webp';
+import dna8 from '@/public/dna8.webp';
+import dna9 from '@/public/dna9.webp';
+import dna10 from '@/public/dna10.webp';
+import dna16 from '@/public/dna16.webp'
+import dna17 from '@/public/dna17.webp'
 
 type Props = {
   children: React.ReactNode;

@@ -1,12 +1,12 @@
 
 import React, { use } from 'react'
-import carleton from '@/public/carleton.png';
+import carleton from '@/public/carleton.webp';
 import TypingTitle from '@/components/typing-title';
-import collage from "@/public/out4.png";
-import turCollage from "@/public/turout.png";
-import portCollage from "@/public/spaport3.png";
-import bordCollage from "@/public/bordout.png";
-import maps from '@/public/mapout.png';
+import collage from "@/public/out4.webp";
+import turCollage from "@/public/turout.webp";
+import portCollage from "@/public/spaport3.webp";
+import bordCollage from "@/public/bordout.webp";
+import maps from '@/public/mapout.webp';
 import Image from 'next/image';
 import { setRequestLocale } from 'next-intl/server';
 import { useTranslations } from 'next-intl';

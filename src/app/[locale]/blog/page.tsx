@@ -4,11 +4,11 @@ import { use } from 'react';
 import Link from 'next/link';
 import Image, { StaticImageData } from 'next/image';
 import TypingTitle from '@/components/typing-title';
-import spratt from '@/public/spratt.jpg';
-import warsh from '@/public/warsh.jpg';
-import metamask from '@/public/metamask.png';
-import immigration from '@/public/immigration.png';
-import dna1 from '@/public/dna1.jpg';
+import spratt from '@/public/spratt.webp';
+import warsh from '@/public/warsh-photo.webp';
+import metamask from '@/public/metamask.webp';
+import immigration from '@/public/immigration.webp';
+import dna1 from '@/public/dna1.webp';
 
 type Props = {
   children: React.ReactNode;

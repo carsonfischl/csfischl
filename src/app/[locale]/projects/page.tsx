@@ -1,8 +1,8 @@
 
 import React, { use } from 'react'
 import TypingTitle from '@/components/typing-title';
-import vid from '@/public/maxresdefault.jpg';
-import dna17 from '@/public/Kids Science Experiment.png';
+import vid from '@/public/maxresdefault.webp';
+import dna17 from '@/public/Kids Science Experiment.webp';
 import Image from 'next/image';
 import { setRequestLocale } from 'next-intl/server';
 import { useTranslations } from 'next-intl';

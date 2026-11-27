@@ -2,12 +2,12 @@ import React, { use } from 'react'
 import { setRequestLocale } from 'next-intl/server';
 import { useTranslations } from 'next-intl';
 import TypingTitle from '@/components/typing-title';
-import warsh from '@/public/warsh.jpg';
-import warsh2 from '@/public/warsh.png';
+import warsh from '@/public/warsh-photo.webp';
+import warsh2 from '@/public/warsh.webp';
 import Image from 'next/image';
-import janekevin from '@/public/janekevin2.jpeg';
-import lauder from '@/public/lauder.png';
-import epstein from '@/public/epstein.png';
+import janekevin from '@/public/janekevin2.webp';
+import lauder from '@/public/lauder.webp';
+import epstein from '@/public/epstein.webp';
 
 type Props = {
   children: React.ReactNode;

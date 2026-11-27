@@ -1,11 +1,11 @@
 
 import React, { use } from 'react'
 import Image from 'next/image';
-import carleton from '@/public/carletongrad.png';
+import carleton from '@/public/carletongrad.webp';
 import TypingTitle from '@/components/typing-title';
 import carleton2 from '@/public/Carleton_Logo.svg';
 import ubordeaux from '@/public/ubordeaux.svg';
-import bdxgrad from '@/public/bdxgrad.png';
+import bdxgrad from '@/public/bdxgrad.webp';
 import { setRequestLocale } from 'next-intl/server';
 import { useTranslations } from 'next-intl';
 

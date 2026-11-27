@@ -2,11 +2,11 @@ import React, { use } from 'react'
 import { setRequestLocale } from 'next-intl/server';
 import { useTranslations } from 'next-intl';
 import TypingTitle from '@/components/typing-title';
-import greenland from '@/public/spratt.jpg';
+import greenland from '@/public/spratt.webp';
 import Image from 'next/image';
-import trump1 from '@/public/trump1.png';
-import trumpvert from '@/public/trumpvert2.png';
-import trump5 from '@/public/trump5.png';
+import trump1 from '@/public/trump1.webp';
+import trumpvert from '@/public/trumpvert2.webp';
+import trump5 from '@/public/trump5.webp';
 
 type Props = {
   children: React.ReactNode;
