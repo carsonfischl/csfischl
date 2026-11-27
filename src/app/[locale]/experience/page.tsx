@@ -1,7 +1,7 @@
 
 import React, { use } from 'react'
 import TypingTitle from '@/components/typing-title';
-import snps from '@/public/combined.png';
+import snps from '@/public/combined2.jpg';
 import Image from 'next/image';
 import ottawa from '@/public/govCanada.png';
 import nyc from '@/public/fdmout.png'
