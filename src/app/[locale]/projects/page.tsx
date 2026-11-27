@@ -32,30 +32,30 @@ function Projects({params}: Props) {
            <div className="text-4xl font-bold">
              <TypingTitle text={t('title')} />
            </div>
-           <p className="text-base sm:text-lg md:text-xl text-left">
+           <p className="text-base sm:text-lg md:text-xl text-start">
                {s('content')}
             </p>
-            <p className="text-base sm:text-lg md:text-xl text-left">
+            <p className="text-base sm:text-lg md:text-xl text-start">
               {s('content2')}
             </p>
             <a href="https://www.youtube.com/watch?v=fMnjaRC_7Jc" target="_blank" rel="noopener noreferrer" className="hover:underline">
               <Image src={dna17} alt="YouTube Video Thumbnail" />
             </a>
-            <p className="text-base sm:text-lg md:text-xl text-left">
+            <p className="text-base sm:text-lg md:text-xl text-start">
               {s('content3')}
             </p>
             <a href="http://youtube.com/watch?v=b90dwUP8zb4" target="_blank" rel="noopener noreferrer" className="hover:underline">
               <Image src={vid} alt="YouTube Video Thumbnail" />
             </a>
             {/* <PDFViewer /> */}
-           <p className="text-base sm:text-lg md:text-xl text-left">
+           <p className="text-base sm:text-lg md:text-xl text-start">
               {s('content4')}
             </p>
             <div className="w-full pb-12 pt-6">
               <iframe src="https://csfischl.vercel.app/FISCHL_Carson_M1EBA_2023_2024.pdf" className='w-full h-[100vh] mx-auto overflow-hidden'></iframe>
             </div>
             {/* <embed src={m1thesis} type="application/pdf"></embed> */}
-            <p className='text-base sm:text-lg md:text-xl text-left'>
+            <p className='text-base sm:text-lg md:text-xl text-start'>
               {s('content5')}
              </p>
             <div className="w-full pb-12 pt-6">

@@ -42,58 +42,58 @@ function page({params}: Props) {
           <h1 className=''>{t('date')}</h1>
         </div>
         {/* <Image src={warsh} alt="Photo of Warsh" /> */}
-        <p className="text-base sm:text-lg md:text-xl text-left first-letter:text-5xl first-letter:font-bold first-letter:mr-2 mb-0 pb-0">
+        <p className="text-base sm:text-lg md:text-xl text-start first-letter:text-5xl first-letter:font-bold first-letter:mr-2 mb-0 pb-0">
           {t('content.paragraph1')}
         </p> 
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8 mt-0 pt-0">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8 mt-0 pt-0">
             {t('content.paragraph2')}
         </p>
-        <Link href="https://metamask.io/" className="text-black hover:underline text-base sm:text-lg md:text-xl text-left font-extrabold">
+        <Link href="https://metamask.io/" className="text-black hover:underline text-base sm:text-lg md:text-xl text-start font-extrabold">
             https://metamask.io/
         </Link>
         <Image src={metamask} alt="MetaMask" className="my-4" />
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph3')}
         </p>
         <div className="flex gap-4 justify-center my-4">
           <Image src={testnetworks} alt="MetaMask Test Networks" width={300} height={300} className="w-1/2" />
           <Image src={testnetworks2} alt="MetaMask Test Networks Dropdown" width={300} height={300} className="w-1/2" />
         </div>
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph4')}
         </p>
-        <Link href="https://cloud.google.com/application/web3/faucet/ethereum/sepolia" className="text-black hover:underline text-base sm:text-lg md:text-xl text-left font-extrabold">
+        <Link href="https://cloud.google.com/application/web3/faucet/ethereum/sepolia" className="text-black hover:underline text-base sm:text-lg md:text-xl text-start font-extrabold">
             https://cloud.google.com/application/web3/faucet/ethereum/sepolia
         </Link>
         <Image src={google} alt="Google Sepolia Faucet" className="my-4" />
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph5')}
         </p>
-        <Link href="https://wizard.openzeppelin.com/" className="text-black hover:underline text-base sm:text-lg md:text-xl text-left font-extrabold">
+        <Link href="https://wizard.openzeppelin.com/" className="text-black hover:underline text-base sm:text-lg md:text-xl text-start font-extrabold">
             https://wizard.openzeppelin.com/
         </Link>
         <Image src={wizard} alt="OpenZeppelin Contracts Wizard" className="my-4" />
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph6')}
         </p>
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph7')}
         </p>
         <Image src={remix1} alt="Remix IDE" className="my-4" />
         <Image src={remix2} alt="Remix IDE Deploy and Run Transactions" className="my-4" />
-                <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+                <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph8')}
         </p>
         <Image src={remix3} alt="Remix IDE Deployed Contract" className="my-4" />
         <Image src={remix4} alt="Remix IDE Interact with Deployed Contract" className="my-4" />
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph9')}
         </p>
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph10')}
         </p>
         <Image src={remix5} alt="Remix IDE Token Address" className="my-4" />
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph11')}
         </p>
         <div className="flex gap-4 justify-center my-4">
@@ -101,7 +101,7 @@ function page({params}: Props) {
           <Image src={metamask3} alt="MetaMask Token Details" width={300} height={300} className="w-1/3" />
           <Image src={metamask4} alt="MetaMask Token Transfer" width={300} height={300} className="w-1/3" />
         </div>
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph12')}
         </p>
         <Image src={metamask5} alt="MetaMask Token Transfer Confirmation" className="my-4 w-1/2" />

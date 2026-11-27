@@ -33,28 +33,28 @@ function page({params}: Props) {
           <h1 className=''>{t('date')}</h1>
         </div>
         <Image src={plane} alt="Plane Landing" />
-        <p className="text-base sm:text-lg md:text-xl text-left first-letter:text-5xl first-letter:font-bold first-letter:mr-2 mb-0 pb-0">
+        <p className="text-base sm:text-lg md:text-xl text-start first-letter:text-5xl first-letter:font-bold first-letter:mr-2 mb-0 pb-0">
           {t('content.paragraph1')}
         </p> 
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8 mt-0 pt-0">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8 mt-0 pt-0">
             {t('content.paragraph2')}
         </p>
         <Image src={us} alt="US citizenship revocation" />
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph3')}
         </p>
        <Image src={italy} alt="Italy citizenship revocation" />
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph4')}
         </p>
         <Image src={canada} alt="Canada citizenship revocation" />
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph5')}
         </p>
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph6')}
         </p>
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph7')}
         </p>
     </main>

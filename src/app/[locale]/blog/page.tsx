@@ -70,7 +70,7 @@ function Blog({params}: Props) {
               href={`/${locale}/blog/${post.slug}`}
               className="flex items-center gap-6 px-6 py-3 border rounded-lg shadow hover:shadow-lg transition-shadow bg-white"
             >
-              <div className="flex-1 text-left">
+              <div className="flex-1 text-start">
                 <h2 className="text-2xl font-semibold mb-2">{postT('title')}</h2>
                 <p className="text-gray-500 text-sm mb-3">{post.date}</p>
                 <p className="text-gray-700 line-clamp-3">{postT('content.paragraph1')}</p>

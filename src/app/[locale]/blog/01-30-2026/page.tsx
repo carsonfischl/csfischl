@@ -32,40 +32,40 @@ function page({params}: Props) {
           <h1 className=''>{t('date')}</h1>
         </div>
         <Image src={warsh} alt="Photo of Warsh" />
-        <p className="text-base sm:text-lg md:text-xl text-left first-letter:text-5xl first-letter:font-bold first-letter:mr-2 mb-0 pb-0">
+        <p className="text-base sm:text-lg md:text-xl text-start first-letter:text-5xl first-letter:font-bold first-letter:mr-2 mb-0 pb-0">
           {t('content.paragraph1')}
         </p> 
         <Image src={warsh2} alt="Warsh" className='scale-70 m-0 p-0'/>
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8 mt-0 pt-0">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8 mt-0 pt-0">
             {t('content.paragraph2')}
         </p>
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph3')}
         </p>
         <Image src={janekevin} alt="Janekevin" className='m-0 p-0'/>
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph4')}
         </p>
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph5')}
         </p>
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8 mb-0 pb-0">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8 mb-0 pb-0">
             {t('content.paragraph6')}
         </p>
         <Image src={lauder} alt="Lauder" className='m-0 p-0'/>
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph7')}
         </p>
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph8')}
         </p>
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph9')}
         </p>
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph10')}
         </p>
-        <p className="text-base sm:text-lg md:text-xl text-left indent-8">
+        <p className="text-base sm:text-lg md:text-xl text-start indent-8">
             {t('content.paragraph11')}
         </p>
         <Image src={epstein} alt="Epstein" className='m-0 p-0'/>

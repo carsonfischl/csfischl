@@ -35,13 +35,18 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   };
 }
 
+const RTL_LOCALES = ['ar', 'ur', 'fa'];
+
 export default function RootLayout({
   children,
+  params,
 }: Readonly<{
   children: React.ReactNode;
+  params: Promise<{ locale: string }>;
 }>) {
+  const { locale } = use(params);
   return (
-    <html lang="en">
+    <html lang={locale} dir={RTL_LOCALES.includes(locale) ? 'rtl' : 'ltr'}>
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         {/* <SidebarProvider>
           <AppSidebar /> */}
